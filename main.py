@@ -114,7 +114,7 @@ def U(b,s,L2,q,r,t):
  while 1:
   try:
    w=[]
-   for z in c:w+=[(-Q(z[1],-s,d-1,-30001,30001,0 if z[2] else q+1,r-1,1),z)]
+   for z in c:w+=[(Q(z[1],-s,d-1,-30001,30001,0 if z[2] else q+1,r-1,1),z)]
    w.sort();best=w[0][1][0];c=[z for v,z in w];d+=1
   except A:break
  return best
